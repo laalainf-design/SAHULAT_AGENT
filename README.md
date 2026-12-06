@@ -4,6 +4,8 @@
 **FemHack 2026 x Sahulat · Track AI&DS · Intermediate · Individual · Agentic AI**
 **Builder:** Laalain Fatima
 
+LIVE LINK : https://sahulatagent-6bkvturko2ugqbz6zxarm9.streamlit.app/
+
 Sahulat Agent is a chat assistant for the proposed Sahulat super app. It does two jobs with **real tools**, not just answers:
 
 - **Booking Assistant (Option B):** finds providers by service and area, proposes real slots from `provider_availability.csv`, and books a slot after the customer approves.
