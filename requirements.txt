@@ -1,0 +1,9 @@
+streamlit
+pandas
+openpyxl
+python-dotenv
+groq
+langgraph
+langchain-groq
+langchain-core
+pydantic
